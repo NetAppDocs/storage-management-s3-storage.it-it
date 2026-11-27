@@ -31,6 +31,7 @@ image:screenshot-edit-amazon-s3-bucket.png["Uno screenshot che mostra come selez
 
 
 
+[[change-the-versioning-setting]]
 == Modificare l'impostazione di controllo delle versioni
 
 Il controllo delle versioni consente di conservare più versioni di un oggetto in un bucket, in modo da poter ripristinare gli oggetti eliminati o sovrascritti accidentalmente.  È possibile modificare l'impostazione di controllo delle versioni per gli oggetti futuri quando vengono aggiunti al bucket.  La modifica dell'impostazione di controllo delle versioni non modifica il valore degli oggetti esistenti.
@@ -43,6 +44,7 @@ image:screenshot-amazon-s3-versioning.png["Uno screenshot che mostra come modifi
 
 
 
+[[add-or-change-tags-for-objects-in-the-bucket]]
 == Aggiungi o modifica i tag per gli oggetti nel bucket
 
 I tag sono metadati che puoi utilizzare per raggruppare le risorse e identificare applicazioni, ambienti, regioni, provider cloud e altro ancora.  I tag sono costituiti da una chiave tag e da un valore tag.  È possibile aggiungere tag a un bucket in modo che vengano applicati agli oggetti quando vengono aggiunti al bucket.  È anche possibile modificare ed eliminare i tag e i valori dei tag.
@@ -55,6 +57,7 @@ Dopo aver aggiunto un tag, fare clic su *Applica* per salvare le modifiche.  Se 
 
 
 
+[[change-the-encryption-setting]]
 == Cambiare l'impostazione di crittografia
 
 La crittografia lato server consente di crittografare i dati nella destinazione Amazon S3.  Amazon S3 crittografa i tuoi dati a livello di oggetto quando li scrive sul disco e li decrittografa quando vi accedi.  È possibile modificare l'impostazione di crittografia utilizzata per gli oggetti futuri quando vengono aggiunti al bucket.
